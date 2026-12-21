@@ -2,6 +2,8 @@
 
 A single-page portfolio with a warm, sunlit notebook design. Aspiring Software Engineer, AI/ML and web builder.
 
+**Live Portfolio:** https://apoorva-portfolio-ecru.vercel.app
+
 **Major academic project:** EcoChainAI: A Digital Circular Economy Framework for Intelligent Waste Recovery
 
 ## Features
